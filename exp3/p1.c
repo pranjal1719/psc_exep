@@ -1,4 +1,6 @@
-Q1. Check whether a number is Odd or Even
+//created by pranjal punjabi
+
+//Q1. Check whether a number is Odd or Even
 
 
 
