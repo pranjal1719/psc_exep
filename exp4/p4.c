@@ -1,4 +1,6 @@
-Q4. Count Blanks, Tabs and Newlines using getchar()
+//created by pranjal punjabi
+
+//Q4. Count Blanks, Tabs and Newlines using getchar()
 
 
 
