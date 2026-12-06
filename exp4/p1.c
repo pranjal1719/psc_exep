@@ -1,5 +1,7 @@
-Experiment 4 — Decision Making and Looping
-Q1(a). Print star pattern
+//created by pranjal punjabi
+
+//Experiment 4 — Decision Making and Looping
+//Q1(a). Print star pattern
 
 
 
