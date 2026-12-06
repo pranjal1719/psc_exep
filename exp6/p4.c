@@ -1,4 +1,6 @@
-Q4. Check whether a string is Palindrome
+//created by pranjal punjabi
+
+//Q4. Check whether a string is Palindrome
 
 #include <stdio.h>
 
