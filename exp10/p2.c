@@ -1,4 +1,6 @@
-Q2. Store 10 persons and display information according to age
+//created by pranjal punjabi
+
+//Q2. Store 10 persons and display information according to age
 
 
 #include <stdio.h>
