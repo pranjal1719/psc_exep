@@ -1,4 +1,6 @@
-Q3. Search substring and display starting index
+//created by pranjal punjabi
+
+//Q3. Search substring and display starting index
 
 #include <stdio.h>
 
