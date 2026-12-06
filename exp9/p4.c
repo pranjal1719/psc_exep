@@ -1,4 +1,6 @@
-Q4. Update item price and quantity using function
+//created by pranjal punjabi
+
+//Q4. Update item price and quantity using function
 
 #include <stdio.h>
 
