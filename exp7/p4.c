@@ -1,4 +1,6 @@
-Q4. Calculator using separate functions
+//created by pranjal punjabi
+
+//Q4. Calculator using separate functions
 
 #include <stdio.h>
 
