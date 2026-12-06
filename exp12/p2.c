@@ -1,4 +1,6 @@
-Q2. Write integer numbers into a file, read them back and find their average.
+//created by pranjal punjabi
+
+//Q2. Write integer numbers into a file, read them back and find their average.
 
 #include <stdio.h>
 
