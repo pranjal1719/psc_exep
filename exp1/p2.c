@@ -1,4 +1,6 @@
-Q2. Demonstrate \n and \t escape sequences
+//created by pranjal punjabi
+
+//Q2. Demonstrate \n and \t escape sequences
 
 
 
