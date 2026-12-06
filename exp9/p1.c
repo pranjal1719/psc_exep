@@ -1,4 +1,6 @@
-Q1. Student result table and highest marks
+//created by pranjal punjabi
+
+//Q1. Student result table and highest marks
 
 #include <stdio.h>
 
