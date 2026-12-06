@@ -1,7 +1,7 @@
-#created by pranjal punjabi
-Experiment 1 — Basic C programs
+//created by pranjal punjabi
 
-Q1. Display Hello World
+
+//Q1. Display Hello World
 
 
 
