@@ -1,4 +1,6 @@
-Q2. Multiplication of two 3×3 matrices
+//created by pranjal punjabi
+
+//Q2. Multiplication of two 3×3 matrices
 
 
 #include <stdio.h>
