@@ -1,4 +1,6 @@
-Q6. Sort strings alphabetically
+//created by pranjal punjabi
+
+//Q6. Sort strings alphabetically
 
 #include <stdio.h>
 #include <string.h>
