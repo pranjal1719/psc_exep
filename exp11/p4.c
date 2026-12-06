@@ -1,4 +1,6 @@
-Q4. Find maximum number using function returning pointer
+//created by pranjal punjabi
+
+//Q4. Find maximum number using function returning pointer
 
 #include <stdio.h>
 
