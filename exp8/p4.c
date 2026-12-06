@@ -1,4 +1,6 @@
-Q4. Copy last 3 characters of second string to first string using function
+//created by pranjal punjabi
+
+//Q4. Copy last 3 characters of second string to first string using function
 
 #include <stdio.h>
 #include <string.h>
