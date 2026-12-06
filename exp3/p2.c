@@ -1,4 +1,6 @@
-Q2. Check whether a number is Positive, Negative or Zero
+//created by pranjal punjabi
+
+//Q2. Check whether a number is Positive, Negative or Zero
 
 
 
