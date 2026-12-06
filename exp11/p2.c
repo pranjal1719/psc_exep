@@ -1,4 +1,6 @@
-Q2. Implement mystrcat(s,t) using pointers
+//created by pranjal punjabi
+
+//Q2. Implement mystrcat(s,t) using pointers
 
 #include <stdio.h>
 
