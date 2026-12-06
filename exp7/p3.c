@@ -1,4 +1,6 @@
-Q3. Calculate total amount using return function
+//created by pranjal punjabi
+
+//Q3. Calculate total amount using return function
 
 #include <stdio.h>
 
