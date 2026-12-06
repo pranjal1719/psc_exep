@@ -1,4 +1,6 @@
-Q5. Check Prime Number
+//created by pranjal punjabi
+
+//Q5. Check Prime Number
 
 
 
