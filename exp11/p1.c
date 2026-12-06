@@ -1,4 +1,5 @@
-Q1. Swap two numbers using pointers and function
+//created by pranjal punjabi
+//Q1. Swap two numbers using pointers and function
 
 #include <stdio.h>
 
