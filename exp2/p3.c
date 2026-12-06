@@ -1,4 +1,6 @@
-Q3. Convert seconds into Hours, Minutes and Seconds
+//created by pranjal punjabi
+
+//Q3. Convert seconds into Hours, Minutes and Seconds
 
 
 
