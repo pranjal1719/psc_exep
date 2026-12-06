@@ -1,4 +1,6 @@
-Q2. Sum of digits using recursion
+//created by pranjal punjabi
+
+//Q2. Sum of digits using recursion
 
 #include <stdio.h>
 
