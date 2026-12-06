@@ -1,4 +1,6 @@
-5. Check whether an N×N matrix is symmetric using pointers
+//created by pranjal punjabi
+
+//5. Check whether an N×N matrix is symmetric using pointers
 
 #include <stdio.h>
 
