@@ -1,4 +1,6 @@
-5. Reverse a string
+//created by pranjal punjabi
+
+//5. Reverse a string
 
 #include <stdio.h>
 
