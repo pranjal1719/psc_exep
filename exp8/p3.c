@@ -1,4 +1,6 @@
-Q3. Sort N numbers using function and array argument
+//created by pranjal punjabi
+
+//Q3. Sort N numbers using function and array argument
 
 
 #include <stdio.h>
