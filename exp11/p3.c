@@ -1,4 +1,6 @@
-Q3. Addition of two 3×3 matrices using pointers
+//created by pranjal punjabi
+
+//Q3. Addition of two 3×3 matrices using pointers
 
 #include <stdio.h>
 
