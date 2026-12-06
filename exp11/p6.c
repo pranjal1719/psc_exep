@@ -1,4 +1,6 @@
-6. Student details using pointers and structures; display highest percentage
+//created by pranjal punjabi
+
+//6. Student details using pointers and structures; display highest percentage
 
 
 #include <stdio.h>
