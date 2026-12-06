@@ -1,4 +1,6 @@
-Q3. Sort product details alphabetically by name
+//created by pranjal punjabi
+
+//Q3. Sort product details alphabetically by name
 
 
 #include <stdio.h>
