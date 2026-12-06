@@ -1,4 +1,6 @@
-Q1. Calculate exponent using recursion
+//created by pranjal punjabi
+
+//Q1. Calculate exponent using recursion
 
 #include <stdio.h>
 
