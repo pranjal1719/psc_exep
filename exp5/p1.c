@@ -1,4 +1,6 @@
-Q1. Sum and Average of N numbers
+//created by pranjal punjabi
+
+//Q1. Sum and Average of N numbers
 
 
 
