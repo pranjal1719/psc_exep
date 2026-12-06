@@ -1,4 +1,6 @@
-Q2. Convert lowercase to uppercase and uppercase to lowercase; count characters
+//created by pranjal punjabi
+
+//Q2. Convert lowercase to uppercase and uppercase to lowercase; count characters
 
 
 #include <stdio.h>
