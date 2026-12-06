@@ -1,4 +1,6 @@
-Q1. Print '=' sign 81 times using function
+//created by pranjal punjabi
+
+//Q1. Print '=' sign 81 times using function
 
 
 #include <stdio.h>
