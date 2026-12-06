@@ -1,4 +1,6 @@
-Q2. Calculate and display total amount using function
+//created by pranjal punjabi
+
+//Q2. Calculate and display total amount using function
 
 
 #include <stdio.h>
