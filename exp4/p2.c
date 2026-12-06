@@ -1,4 +1,6 @@
-Q2. Factorial of a number
+//created by pranjal punjabi
+
+//Q2. Factorial of a number
 
 
 #include <stdio.h>
