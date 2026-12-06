@@ -1,4 +1,6 @@
-Q6. Delete a particular element
+//created by pranjal punjabi
+
+//Q6. Delete a particular element
 
 #include <stdio.h>
 
